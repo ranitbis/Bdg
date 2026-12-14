@@ -1,0 +1,21 @@
+⚠️ Disclaimer
+
+The content shared on Syntax Codes — including website source codes, scripts, development resources, and posts by the Syntax team — is provided for educational and learning purposes only. While we strive to ensure the accuracy and reliability of the content, we do not guarantee that the codes or information will work flawlessly in every environment or project.
+
+Important Notes:
+
+Use the code at your own risk. We are not responsible for any damage, data loss, or issues that may arise from using or implementing the code.
+
+Some codes may require customization or adjustments depending on your setup or platform.
+
+We encourage users to learn, experiment, and understand how code works rather than directly copying and deploying without review.
+
+Some content may include gambling-related scripts or tools. We do not endorse or promote gambling and are not responsible for any legal, financial, or personal consequences resulting from their use. Users must comply with local laws and exercise responsibility when using such scripts.
+
+Posts and information provided by the Syntax team are intended to guide and assist learners. We are not liable for any misuse, misinterpretation, or unintended consequences arising from the implementation of such posts.
+
+All external libraries, tools, or references included are subject to their respective licenses and terms.
+
+By using this website, you agree to take full responsibility for how you implement and use the code and information shared here.
+
+Happy coding! 🚀                       CHANNEL LINK - @syntax_codes
